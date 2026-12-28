@@ -1,5 +1,7 @@
 # Model Tier Router
 
+English | [简体中文](./README.zh-CN.md)
+
 An open-source, evidence-backed **Agent Skill** that automatically classifies coding models and reasoning effort levels into **Frontier / Standard / Quick** tiers using live authoritative benchmarks and local model availability.
 
 Instead of hardcoding model names (which go stale every 2–3 months) or letting an LLM guess which model is "flagship" vs "fast", `model-tier-router` pulls verifiable public benchmarks, probes what is actually callable on your machine, and outputs deterministic recommendations ready for subagent delegation.
