@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "0.1.0",
+  "categories": {
+    "coding": {
+      "label": "Coding & Software Engineering",
+      "description": "Agentic coding, debugging, refactoring, architecture, and verification.",
+      "primaryMetric": "codingScore",
+      "scoreFormula": {
+        "agentIndexWeight": 0.55,
+        "modelCodingWeight": 0.45,
+        "terminalBenchWeight": 0.55,
+        "frontierCodeWeight": 0.45,
+        "valsBonusMax": 1.5
+      },
+      "freshness": {
+        "pruneSupersededInFamily": true,
+        "keepOlderIfBeatsLatestByPoints": 3.0,
+        "maxModelAgeDays": 180
+      },
+      "dedupeQuickExactVariantsFromStandard": true,
+      "tiers": [
+        {
+          "id": "frontier",
+          "label": "Frontier (旗舰攻坚)",
+          "intent": "Hard architecture, 3D/interactive graphics, multi-module design, tricky race/security debugging, or first-pass high-stakes deliverables.",
+          "maxEntriesPerModel": 2,
+          "rules": {
+            "minRatioOfTopCoding": 0.90,
+            "minTerminalBench": 60,
+            "minEffort": "xhigh",
+            "maxBlendedPricePerM": null,
+            "minOutputSpeedTps": null,
+            "maxWallTimeMin": null,
+            "maxTtfaSec": null
+          },
+          "sortBy": "capability_first"
+        },
+        {
+          "id": "standard",
+          "label": "Standard (主力开发)",
+          "intent": "Everyday feature implementation, multi-file edits, refactors, API integration, and writing thorough tests with fast turnaround (excludes slow/ultra-expensive heavyweights).",
+          "maxEntriesPerModel": 1,
+          "rules": {
+            "minRatioOfTopCoding": 0.80,
+            "minTerminalBench": 52,
+            "minOutputSpeedTps": 60,
+            "maxBlendedPricePerM": 20,
+            "allowSingleEffortCostFastPass": {
+              "maxCostPerTaskUsd": 1.0,
+              "minOutputSpeedTps": 120,
+              "recommendedEffort": "high"
+            },
+            "maxWallTimeMin": 25,
+            "maxTtfaSec": 35
+          },
+          "sortBy": "balanced"
+        },
+        {
+          "id": "quick",
+          "label": "Quick (快速执行)",
+          "intent": "Small HTML/CSS/copy fixes, icon/style tweaks, isolated single-file bugs, boilerplate, or read-only repo/web investigation (high-throughput, fast-response models above a strict coding floor).",
+          "maxEntriesPerModel": 1,
+          "rules": {
+            "minRatioOfTopCoding": 0.72,
+            "minTerminalBench": 48,
+            "minFrontierCode": 33,
+            "minOutputSpeedTps": 100,
+            "maxBlendedPricePerM": 12,
+            "maxEffort": "high",
+            "allowSingleEffortCostFastPass": {
+              "maxCostPerTaskUsd": 1.0,
+              "minOutputSpeedTps": 120,
+              "recommendedEffort": "medium"
+            },
+            "maxWallTimeMin": 22,
+            "maxTtfaSec": 25
+          },
+          "sortBy": "speed_first"
+        }
+      ],
+      "localOnlyFallback": {
+        "minLocalRubricScore": 80,
+        "minLocalPassRatePct": 66,
+        "note": "Models without public AA/Vals coding scores stay in evidence='local-bench-only' or 'unranked' unless local bench evidence meets the floor."
+      },
+      "excludeModelPatterns": [
+        "^auto$",
+        "embedding",
+        "image",
+        "whisper",
+        "tts",
+        "decision",
+        "experimental-internal",
+        "gpt-3-5",
+        "gpt-4($|-)",
+        "gpt-4o",
+        "gpt-41-copilot",
+        "gpt-4-1",
+        "healthcare$",
+        "for-law"
+      ]
+    }
+  }
+}

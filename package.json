@@ -1,0 +1,26 @@
+{
+  "name": "model-tier-router",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Evidence-backed model tier router skill: syncs authoritative coding benchmarks, probes locally available models, and produces deterministic Frontier / Standard / Quick recommendations.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-benchmarks.mjs",
+    "probe": "node scripts/probe-local.mjs",
+    "rank": "node scripts/rank-tiers.mjs",
+    "recommend": "node scripts/recommend.mjs",
+    "update": "node scripts/sync-benchmarks.mjs && node scripts/probe-local.mjs && node scripts/rank-tiers.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "agent-skill",
+    "llm",
+    "model-routing",
+    "coding-benchmarks",
+    "ai-agents"
+  ]
+}

@@ -1,0 +1,4898 @@
+{
+  "schemaVersion": "0.1.0",
+  "category": "coding",
+  "generatedAt": "2026-12-25T07:14:51.204Z",
+  "benchmarkSyncedAt": "2026-12-25T07:07:09.108Z",
+  "localProbedAt": null,
+  "mode": "global",
+  "billingMode": "api",
+  "topCodingScore": 62.03,
+  "sources": [
+    {
+      "id": "aa-coding-agents",
+      "name": "Artificial Analysis Coding Agent Index v2.1",
+      "url": "https://artificialanalysis.ai/agents/coding-agents",
+      "count": 79,
+      "ok": true
+    },
+    {
+      "id": "aa-models",
+      "name": "Artificial Analysis Intelligence Index v5.1 (per-effort)",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "count": 314,
+      "ok": true
+    },
+    {
+      "id": "vals-index",
+      "name": "Vals Index v2.3",
+      "url": "https://www.vals.ai/benchmarks/vals_index",
+      "count": 41,
+      "ok": true
+    },
+    {
+      "id": "models-dev",
+      "name": "models.dev Official Pricing & Release Catalog",
+      "url": "https://models.dev/api.json",
+      "count": 114,
+      "ok": true
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter Models API",
+      "url": "https://openrouter.ai/api/v1/models",
+      "count": 347,
+      "ok": true
+    }
+  ],
+  "tiers": {
+    "frontier": {
+      "id": "frontier",
+      "label": "Frontier (旗舰攻坚)",
+      "intent": "Hard architecture, 3D/interactive graphics, multi-module design, tricky race/security debugging, or first-pass high-stakes deliverables.",
+      "rules": {
+        "minRatioOfTopCoding": 0.9,
+        "minTerminalBench": 60,
+        "minEffort": "high",
+        "maxBlendedPricePerM": null,
+        "minOutputSpeedTps": null,
+        "maxWallTimeMin": null,
+        "maxTtfaSec": null
+      },
+      "primary": {
+        "key": "global::claude-opus-5-6::max",
+        "instanceId": "global",
+        "instanceName": "Public Catalog",
+        "modelId": "claude-opus-5-6",
+        "label": "claude-opus-5-6",
+        "modelSlug": "claude-opus-5-6",
+        "effort": "max",
+        "benchmarkedAtEffort": "max",
+        "benchmarkedEffortCount": 5,
+        "effortControl": "effort",
+        "harnessFamily": "generic",
+        "harnessExactMatch": false,
+        "routeLabel": "Public",
+        "billing": "api",
+        "billingMode": "api",
+        "releaseDate": "2026-12-21",
+        "evidenceLevel": "public-agent-benchmark",
+        "evidenceSources": [
+          "AA Coding Agents v2.1 (Claude Code)",
+          "AA Models v5.1",
+          "Vals Index v2.3"
+        ],
+        "metrics": {
+          "codingScore": 62.03,
+          "agentIndex": 59.8,
+          "terminalBench": 68.69,
+          "frontierCode": 53.18,
+          "sweAtlasQna": 57.53,
+          "valsCoding": 77.79,
+          "valsIndex": 70.03,
+          "intelligenceIndex": 65.23,
+          "wallTimeMin": 65.22,
+          "costPerTaskUsd": 10.9236,
+          "ttfaSec": 148.57,
+          "outputSpeedTps": 125.17,
+          "inputPricePerM": 4,
+          "outputPricePerM": 20,
+          "blendedPricePerM": 16,
+          "localTps": null,
+          "localTtfatSec": null,
+          "localRubricScore": null,
+          "localPassRatePct": null
+        },
+        "modelSelection": {
+          "instanceId": "global",
+          "model": "claude-opus-5-6",
+          "effort": "max"
+        },
+        "startThreadCompatible": true,
+        "alternates": []
+      },
+      "recommendations": [
+        {
+          "key": "global::claude-opus-5-6::max",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "claude-opus-5-6",
+          "label": "claude-opus-5-6",
+          "modelSlug": "claude-opus-5-6",
+          "effort": "max",
+          "benchmarkedAtEffort": "max",
+          "benchmarkedEffortCount": 5,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-12-21",
+          "evidenceLevel": "public-agent-benchmark",
+          "evidenceSources": [
+            "AA Coding Agents v2.1 (Claude Code)",
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 62.03,
+            "agentIndex": 59.8,
+            "terminalBench": 68.69,
+            "frontierCode": 53.18,
+            "sweAtlasQna": 57.53,
+            "valsCoding": 77.79,
+            "valsIndex": 70.03,
+            "intelligenceIndex": 65.23,
+            "wallTimeMin": 65.22,
+            "costPerTaskUsd": 10.9236,
+            "ttfaSec": 148.57,
+            "outputSpeedTps": 125.17,
+            "inputPricePerM": 4,
+            "outputPricePerM": 20,
+            "blendedPricePerM": 16,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "claude-opus-5-6",
+            "effort": "max"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        },
+        {
+          "key": "global::claude-sonnet-5-6::max",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "claude-sonnet-5-6",
+          "label": "claude-sonnet-5-6",
+          "modelSlug": "claude-sonnet-5-6",
+          "effort": "max",
+          "benchmarkedAtEffort": "max",
+          "benchmarkedEffortCount": 5,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-12-21",
+          "evidenceLevel": "public-agent-benchmark",
+          "evidenceSources": [
+            "AA Coding Agents v2.1 (Claude Code)",
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 59.67,
+            "agentIndex": 57.29,
+            "terminalBench": 67.68,
+            "frontierCode": 49.88,
+            "sweAtlasQna": 54.3,
+            "valsCoding": 76.8,
+            "valsIndex": 68.28,
+            "intelligenceIndex": 59.31,
+            "wallTimeMin": 42.11,
+            "costPerTaskUsd": 3.9272,
+            "ttfaSec": 129.31,
+            "outputSpeedTps": 169.16,
+            "inputPricePerM": 2,
+            "outputPricePerM": 10,
+            "blendedPricePerM": 8,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "claude-sonnet-5-6",
+            "effort": "max"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        },
+        {
+          "key": "global::claude-fable-5-2::xhigh",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "claude-fable-5-2",
+          "label": "claude-fable-5-2",
+          "modelSlug": "claude-fable-5-2",
+          "effort": "xhigh",
+          "benchmarkedAtEffort": "xhigh",
+          "benchmarkedEffortCount": 5,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-11-09",
+          "evidenceLevel": "public-agent-benchmark",
+          "evidenceSources": [
+            "AA Coding Agents v2.1 (Claude Code)",
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 59.4,
+            "agentIndex": 58.47,
+            "terminalBench": 64.14,
+            "frontierCode": 49.18,
+            "sweAtlasQna": 62.1,
+            "valsCoding": 78.51,
+            "valsIndex": 70.35,
+            "intelligenceIndex": 59.04,
+            "wallTimeMin": 53.26,
+            "costPerTaskUsd": 15.4693,
+            "ttfaSec": 68.15,
+            "outputSpeedTps": 108.64,
+            "inputPricePerM": 8,
+            "outputPricePerM": 40,
+            "blendedPricePerM": 32,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "claude-fable-5-2",
+            "effort": "xhigh"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        },
+        {
+          "key": "global::claude-fable-5-2::high",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "claude-fable-5-2",
+          "label": "claude-fable-5-2",
+          "modelSlug": "claude-fable-5-2",
+          "effort": "high",
+          "benchmarkedAtEffort": "high",
+          "benchmarkedEffortCount": 5,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-11-09",
+          "evidenceLevel": "public-agent-benchmark",
+          "evidenceSources": [
+            "AA Coding Agents v2.1 (Claude Code)",
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 59.19,
+            "agentIndex": 58.24,
+            "terminalBench": 64.14,
+            "frontierCode": 48.74,
+            "sweAtlasQna": 61.83,
+            "valsCoding": 78.51,
+            "valsIndex": 70.35,
+            "intelligenceIndex": 58.05,
+            "wallTimeMin": 31.32,
+            "costPerTaskUsd": 7.5068,
+            "ttfaSec": 23.46,
+            "outputSpeedTps": 107.74,
+            "inputPricePerM": 8,
+            "outputPricePerM": 40,
+            "blendedPricePerM": 32,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "claude-fable-5-2",
+            "effort": "high"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        },
+        {
+          "key": "global::gemini-4-neon::xhigh",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "gemini-4-neon",
+          "label": "gemini-4-neon",
+          "modelSlug": "gemini-4-neon",
+          "effort": "xhigh",
+          "benchmarkedAtEffort": "xhigh",
+          "benchmarkedEffortCount": 4,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-11-18",
+          "evidenceLevel": "public-agent-benchmark",
+          "evidenceSources": [
+            "AA Coding Agents v2.1 (Antigravity CLI)",
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 58.4,
+            "agentIndex": 58.81,
+            "terminalBench": 65.66,
+            "frontierCode": 43.03,
+            "sweAtlasQna": 67.74,
+            "valsCoding": 73.21,
+            "valsIndex": 69.76,
+            "intelligenceIndex": 59.39,
+            "wallTimeMin": 30.48,
+            "costPerTaskUsd": 6.8649,
+            "ttfaSec": 57.18,
+            "outputSpeedTps": 127.09,
+            "inputPricePerM": 3,
+            "outputPricePerM": 15,
+            "blendedPricePerM": 12,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "gemini-4-neon",
+            "effort": "xhigh"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        },
+        {
+          "key": "global::gpt-6-3-astra::max",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "gpt-6-3-astra",
+          "label": "gpt-6-3-astra",
+          "modelSlug": "gpt-6-3-astra",
+          "effort": "max",
+          "benchmarkedAtEffort": "max",
+          "benchmarkedEffortCount": 5,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-12-11",
+          "evidenceLevel": "public-agent-benchmark",
+          "evidenceSources": [
+            "AA Coding Agents v2.1 (Codex)",
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 57.31,
+            "agentIndex": 55.29,
+            "terminalBench": 66.16,
+            "frontierCode": 44.59,
+            "sweAtlasQna": 55.11,
+            "valsCoding": 82.18,
+            "valsIndex": 71.74,
+            "intelligenceIndex": 61.46,
+            "wallTimeMin": 22.67,
+            "costPerTaskUsd": 6.1972,
+            "ttfaSec": 192.39,
+            "outputSpeedTps": 46.27,
+            "inputPricePerM": 8,
+            "outputPricePerM": 40,
+            "blendedPricePerM": 32,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "gpt-6-3-astra",
+            "effort": "max"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        }
+      ],
+      "allQualifiedCount": 13
+    },
+    "standard": {
+      "id": "standard",
+      "label": "Standard (主力开发)",
+      "intent": "Everyday feature implementation, multi-file edits, refactors, API integration, and writing thorough tests with fast turnaround (excludes slow/ultra-expensive heavyweights).",
+      "rules": {
+        "minRatioOfTopCoding": 0.8,
+        "minTerminalBench": 52,
+        "minOutputSpeedTps": 60,
+        "maxBlendedPricePerM": 20,
+        "maxWallTimeMin": 25,
+        "maxTtfaSec": 35
+      },
+      "primary": {
+        "key": "global::claude-opus-5-6::high",
+        "instanceId": "global",
+        "instanceName": "Public Catalog",
+        "modelId": "claude-opus-5-6",
+        "label": "claude-opus-5-6",
+        "modelSlug": "claude-opus-5-6",
+        "effort": "high",
+        "benchmarkedAtEffort": "high",
+        "benchmarkedEffortCount": 5,
+        "effortControl": "effort",
+        "harnessFamily": "generic",
+        "harnessExactMatch": false,
+        "routeLabel": "Public",
+        "billing": "api",
+        "billingMode": "api",
+        "releaseDate": "2026-12-21",
+        "evidenceLevel": "public-agent-benchmark",
+        "evidenceSources": [
+          "AA Coding Agents v2.1 (Claude Code)",
+          "AA Models v5.1",
+          "Vals Index v2.3"
+        ],
+        "metrics": {
+          "codingScore": 60.53,
+          "agentIndex": 58.71,
+          "terminalBench": 64.65,
+          "frontierCode": 53.7,
+          "sweAtlasQna": 57.8,
+          "valsCoding": 77.79,
+          "valsIndex": 70.03,
+          "intelligenceIndex": 61.2,
+          "wallTimeMin": 18.22,
+          "costPerTaskUsd": 2.0647,
+          "ttfaSec": 14.33,
+          "outputSpeedTps": 124.72,
+          "inputPricePerM": 4,
+          "outputPricePerM": 20,
+          "blendedPricePerM": 16,
+          "localTps": null,
+          "localTtfatSec": null,
+          "localRubricScore": null,
+          "localPassRatePct": null
+        },
+        "modelSelection": {
+          "instanceId": "global",
+          "model": "claude-opus-5-6",
+          "effort": "high"
+        },
+        "startThreadCompatible": true,
+        "alternates": []
+      },
+      "recommendations": [
+        {
+          "key": "global::claude-opus-5-6::high",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "claude-opus-5-6",
+          "label": "claude-opus-5-6",
+          "modelSlug": "claude-opus-5-6",
+          "effort": "high",
+          "benchmarkedAtEffort": "high",
+          "benchmarkedEffortCount": 5,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-12-21",
+          "evidenceLevel": "public-agent-benchmark",
+          "evidenceSources": [
+            "AA Coding Agents v2.1 (Claude Code)",
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 60.53,
+            "agentIndex": 58.71,
+            "terminalBench": 64.65,
+            "frontierCode": 53.7,
+            "sweAtlasQna": 57.8,
+            "valsCoding": 77.79,
+            "valsIndex": 70.03,
+            "intelligenceIndex": 61.2,
+            "wallTimeMin": 18.22,
+            "costPerTaskUsd": 2.0647,
+            "ttfaSec": 14.33,
+            "outputSpeedTps": 124.72,
+            "inputPricePerM": 4,
+            "outputPricePerM": 20,
+            "blendedPricePerM": 16,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "claude-opus-5-6",
+            "effort": "high"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        },
+        {
+          "key": "global::claude-sonnet-5-6::high",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "claude-sonnet-5-6",
+          "label": "claude-sonnet-5-6",
+          "modelSlug": "claude-sonnet-5-6",
+          "effort": "high",
+          "benchmarkedAtEffort": "high",
+          "benchmarkedEffortCount": 5,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-12-21",
+          "evidenceLevel": "public-agent-benchmark",
+          "evidenceSources": [
+            "AA Coding Agents v2.1 (Claude Code)",
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 55.52,
+            "agentIndex": 53.61,
+            "terminalBench": 58.08,
+            "frontierCode": 51.12,
+            "sweAtlasQna": 51.61,
+            "valsCoding": 76.8,
+            "valsIndex": 68.28,
+            "intelligenceIndex": 54.25,
+            "wallTimeMin": 17.62,
+            "costPerTaskUsd": 0.9985,
+            "ttfaSec": 17.27,
+            "outputSpeedTps": 159.37,
+            "inputPricePerM": 2,
+            "outputPricePerM": 10,
+            "blendedPricePerM": 8,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "claude-sonnet-5-6",
+            "effort": "high"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        },
+        {
+          "key": "global::gemini-4-neon::high",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "gemini-4-neon",
+          "label": "gemini-4-neon",
+          "modelSlug": "gemini-4-neon",
+          "effort": "high",
+          "benchmarkedAtEffort": "high",
+          "benchmarkedEffortCount": 4,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-11-18",
+          "evidenceLevel": "public-agent-benchmark",
+          "evidenceSources": [
+            "AA Coding Agents v2.1 (Antigravity CLI)",
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 55.87,
+            "agentIndex": 55.25,
+            "terminalBench": 64.65,
+            "frontierCode": 41.42,
+            "sweAtlasQna": 59.68,
+            "valsCoding": 73.21,
+            "valsIndex": 69.76,
+            "intelligenceIndex": 56.83,
+            "wallTimeMin": 23.29,
+            "costPerTaskUsd": 4.097,
+            "ttfaSec": 27.82,
+            "outputSpeedTps": 125.87,
+            "inputPricePerM": 3,
+            "outputPricePerM": 15,
+            "blendedPricePerM": 12,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "gemini-4-neon",
+            "effort": "high"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        },
+        {
+          "key": "global::gemini-helium::xhigh",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "gemini-helium",
+          "label": "gemini-helium",
+          "modelSlug": "gemini-helium",
+          "effort": "xhigh",
+          "benchmarkedAtEffort": "xhigh",
+          "benchmarkedEffortCount": 4,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-12-18",
+          "evidenceLevel": "public-agent-benchmark",
+          "evidenceSources": [
+            "AA Coding Agents v2.1 (Antigravity CLI)",
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 50.75,
+            "agentIndex": 50.12,
+            "terminalBench": 59.6,
+            "frontierCode": 39.68,
+            "sweAtlasQna": 51.08,
+            "valsCoding": 61.69,
+            "valsIndex": 63.55,
+            "intelligenceIndex": 55.31,
+            "wallTimeMin": 15.69,
+            "costPerTaskUsd": 1.7178,
+            "ttfaSec": 28.57,
+            "outputSpeedTps": 233.22,
+            "inputPricePerM": 1.5,
+            "outputPricePerM": 7.5,
+            "blendedPricePerM": 6,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "gemini-helium",
+            "effort": "xhigh"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        },
+        {
+          "key": "global::gemini-4-hydrogen::high",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "gemini-4-hydrogen",
+          "label": "gemini-4-hydrogen",
+          "modelSlug": "gemini-4-hydrogen",
+          "effort": "high",
+          "benchmarkedAtEffort": "high",
+          "benchmarkedEffortCount": 4,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-11-12",
+          "evidenceLevel": "public-agent-benchmark",
+          "evidenceSources": [
+            "AA Coding Agents v2.1 (Antigravity CLI)",
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 50.91,
+            "agentIndex": 50.41,
+            "terminalBench": 59.09,
+            "frontierCode": 37.57,
+            "sweAtlasQna": 54.57,
+            "valsCoding": 70.79,
+            "valsIndex": 67.3,
+            "intelligenceIndex": 47.27,
+            "wallTimeMin": 19,
+            "costPerTaskUsd": 2.2478,
+            "ttfaSec": 12.47,
+            "outputSpeedTps": 193.41,
+            "inputPricePerM": 1.5,
+            "outputPricePerM": 7.5,
+            "blendedPricePerM": 6,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "gemini-4-hydrogen",
+            "effort": "high"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        },
+        {
+          "key": "global::gemini-4-carbon::medium",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "gemini-4-carbon",
+          "label": "gemini-4-carbon",
+          "modelSlug": "gemini-4-carbon",
+          "effort": "medium",
+          "benchmarkedAtEffort": "medium",
+          "benchmarkedEffortCount": 3,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-11-10",
+          "evidenceLevel": "public-model-benchmark",
+          "evidenceSources": [
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 52.74,
+            "agentIndex": null,
+            "terminalBench": 61.62,
+            "frontierCode": 39.45,
+            "sweAtlasQna": null,
+            "valsCoding": 73.32,
+            "valsIndex": 69.27,
+            "intelligenceIndex": 53.47,
+            "wallTimeMin": null,
+            "costPerTaskUsd": null,
+            "ttfaSec": 22.35,
+            "outputSpeedTps": 84.63,
+            "inputPricePerM": 4,
+            "outputPricePerM": 20,
+            "blendedPricePerM": 16,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "gemini-4-carbon",
+            "effort": "medium"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        }
+      ],
+      "allQualifiedCount": 11
+    },
+    "quick": {
+      "id": "quick",
+      "label": "Quick (快速执行)",
+      "intent": "Small HTML/CSS/copy fixes, icon/style tweaks, isolated single-file bugs, boilerplate, or read-only repo/web investigation (high-throughput, low-cost models above a strict coding floor).",
+      "rules": {
+        "minRatioOfTopCoding": 0.72,
+        "minTerminalBench": 48,
+        "minFrontierCode": 33,
+        "minOutputSpeedTps": 100,
+        "maxBlendedPricePerM": 12,
+        "maxEffort": "high",
+        "allowSingleEffortCostFastPass": {
+          "maxCostPerTaskUsd": 1,
+          "minOutputSpeedTps": 120,
+          "recommendedEffort": "high"
+        },
+        "maxWallTimeMin": 22,
+        "maxTtfaSec": 25
+      },
+      "primary": {
+        "key": "global::claude-sonnet-5-6::high",
+        "instanceId": "global",
+        "instanceName": "Public Catalog",
+        "modelId": "claude-sonnet-5-6",
+        "label": "claude-sonnet-5-6",
+        "modelSlug": "claude-sonnet-5-6",
+        "effort": "high",
+        "benchmarkedAtEffort": "high",
+        "benchmarkedEffortCount": 5,
+        "effortControl": "effort",
+        "harnessFamily": "generic",
+        "harnessExactMatch": false,
+        "routeLabel": "Public",
+        "billing": "api",
+        "billingMode": "api",
+        "releaseDate": "2026-12-21",
+        "evidenceLevel": "public-agent-benchmark",
+        "evidenceSources": [
+          "AA Coding Agents v2.1 (Claude Code)",
+          "AA Models v5.1",
+          "Vals Index v2.3"
+        ],
+        "metrics": {
+          "codingScore": 55.52,
+          "agentIndex": 53.61,
+          "terminalBench": 58.08,
+          "frontierCode": 51.12,
+          "sweAtlasQna": 51.61,
+          "valsCoding": 76.8,
+          "valsIndex": 68.28,
+          "intelligenceIndex": 54.25,
+          "wallTimeMin": 17.62,
+          "costPerTaskUsd": 0.9985,
+          "ttfaSec": 17.27,
+          "outputSpeedTps": 159.37,
+          "inputPricePerM": 2,
+          "outputPricePerM": 10,
+          "blendedPricePerM": 8,
+          "localTps": null,
+          "localTtfatSec": null,
+          "localRubricScore": null,
+          "localPassRatePct": null
+        },
+        "modelSelection": {
+          "instanceId": "global",
+          "model": "claude-sonnet-5-6",
+          "effort": "high"
+        },
+        "startThreadCompatible": true,
+        "alternates": []
+      },
+      "recommendations": [
+        {
+          "key": "global::claude-sonnet-5-6::high",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "claude-sonnet-5-6",
+          "label": "claude-sonnet-5-6",
+          "modelSlug": "claude-sonnet-5-6",
+          "effort": "high",
+          "benchmarkedAtEffort": "high",
+          "benchmarkedEffortCount": 5,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-12-21",
+          "evidenceLevel": "public-agent-benchmark",
+          "evidenceSources": [
+            "AA Coding Agents v2.1 (Claude Code)",
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 55.52,
+            "agentIndex": 53.61,
+            "terminalBench": 58.08,
+            "frontierCode": 51.12,
+            "sweAtlasQna": 51.61,
+            "valsCoding": 76.8,
+            "valsIndex": 68.28,
+            "intelligenceIndex": 54.25,
+            "wallTimeMin": 17.62,
+            "costPerTaskUsd": 0.9985,
+            "ttfaSec": 17.27,
+            "outputSpeedTps": 159.37,
+            "inputPricePerM": 2,
+            "outputPricePerM": 10,
+            "blendedPricePerM": 8,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "claude-sonnet-5-6",
+            "effort": "high"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        },
+        {
+          "key": "global::gemini-helium::high",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "gemini-helium",
+          "label": "gemini-helium",
+          "modelSlug": "gemini-helium",
+          "effort": "high",
+          "benchmarkedAtEffort": "high",
+          "benchmarkedEffortCount": 4,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-12-18",
+          "evidenceLevel": "public-agent-benchmark",
+          "evidenceSources": [
+            "AA Coding Agents v2.1 (Antigravity CLI)",
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 48.04,
+            "agentIndex": 46.88,
+            "terminalBench": 59.6,
+            "frontierCode": 35.08,
+            "sweAtlasQna": 45.97,
+            "valsCoding": 61.69,
+            "valsIndex": 63.55,
+            "intelligenceIndex": 50.08,
+            "wallTimeMin": 13.82,
+            "costPerTaskUsd": 1.2709,
+            "ttfaSec": 16.76,
+            "outputSpeedTps": 219.65,
+            "inputPricePerM": 1.5,
+            "outputPricePerM": 7.5,
+            "blendedPricePerM": 6,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "gemini-helium",
+            "effort": "high"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        },
+        {
+          "key": "global::gemini-4-hydrogen::high",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "gemini-4-hydrogen",
+          "label": "gemini-4-hydrogen",
+          "modelSlug": "gemini-4-hydrogen",
+          "effort": "high",
+          "benchmarkedAtEffort": "high",
+          "benchmarkedEffortCount": 4,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-11-12",
+          "evidenceLevel": "public-agent-benchmark",
+          "evidenceSources": [
+            "AA Coding Agents v2.1 (Antigravity CLI)",
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 50.91,
+            "agentIndex": 50.41,
+            "terminalBench": 59.09,
+            "frontierCode": 37.57,
+            "sweAtlasQna": 54.57,
+            "valsCoding": 70.79,
+            "valsIndex": 67.3,
+            "intelligenceIndex": 47.27,
+            "wallTimeMin": 19,
+            "costPerTaskUsd": 2.2478,
+            "ttfaSec": 12.47,
+            "outputSpeedTps": 193.41,
+            "inputPricePerM": 1.5,
+            "outputPricePerM": 7.5,
+            "blendedPricePerM": 6,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "gemini-4-hydrogen",
+            "effort": "high"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        },
+        {
+          "key": "global::gemini-4-neon::medium",
+          "instanceId": "global",
+          "instanceName": "Public Catalog",
+          "modelId": "gemini-4-neon",
+          "label": "gemini-4-neon",
+          "modelSlug": "gemini-4-neon",
+          "effort": "medium",
+          "benchmarkedAtEffort": "medium",
+          "benchmarkedEffortCount": 4,
+          "effortControl": "effort",
+          "harnessFamily": "generic",
+          "harnessExactMatch": false,
+          "routeLabel": "Public",
+          "billing": "api",
+          "billingMode": "api",
+          "releaseDate": "2026-11-18",
+          "evidenceLevel": "public-model-benchmark",
+          "evidenceSources": [
+            "AA Models v5.1",
+            "Vals Index v2.3"
+          ],
+          "metrics": {
+            "codingScore": 47.99,
+            "agentIndex": null,
+            "terminalBench": 55.05,
+            "frontierCode": 36.93,
+            "sweAtlasQna": null,
+            "valsCoding": 73.21,
+            "valsIndex": 69.76,
+            "intelligenceIndex": 50.51,
+            "wallTimeMin": null,
+            "costPerTaskUsd": null,
+            "ttfaSec": 21.95,
+            "outputSpeedTps": 124.37,
+            "inputPricePerM": 3,
+            "outputPricePerM": 15,
+            "blendedPricePerM": 12,
+            "localTps": null,
+            "localTtfatSec": null,
+            "localRubricScore": null,
+            "localPassRatePct": null
+          },
+          "modelSelection": {
+            "instanceId": "global",
+            "model": "gemini-4-neon",
+            "effort": "medium"
+          },
+          "startThreadCompatible": true,
+          "alternates": []
+        }
+      ],
+      "allQualifiedCount": 6
+    }
+  },
+  "superseded": [
+    {
+      "modelSlug": "claude-opus-5-5",
+      "family": "claude-opus",
+      "supersededBy": "claude-opus-5-6",
+      "bestCodingScore": 58.01,
+      "latestCodingScore": 62.03
+    },
+    {
+      "modelSlug": "claude-fable-5-1",
+      "family": "claude-fable",
+      "supersededBy": "claude-fable-5-2",
+      "bestCodingScore": 49.92,
+      "latestCodingScore": 59.4
+    },
+    {
+      "modelSlug": "claude-sonnet-5-5",
+      "family": "claude-sonnet",
+      "supersededBy": "claude-sonnet-5-6",
+      "bestCodingScore": 56.49,
+      "latestCodingScore": 59.67
+    },
+    {
+      "modelSlug": "gpt-6-2-astra",
+      "family": "gpt-astra",
+      "supersededBy": "gpt-6-3-astra",
+      "bestCodingScore": 54.85,
+      "latestCodingScore": 57.31
+    },
+    {
+      "modelSlug": "gpt-6-astra",
+      "family": "gpt-astra",
+      "supersededBy": "gpt-6-3-astra",
+      "bestCodingScore": 52.08,
+      "latestCodingScore": 57.31
+    },
+    {
+      "modelSlug": "mai-code-2",
+      "family": "mai-code",
+      "supersededBy": "mai-code-2-1",
+      "bestCodingScore": 34.87,
+      "latestCodingScore": 50.62
+    },
+    {
+      "modelSlug": "gpt-6-1-sol",
+      "family": "gpt-sol",
+      "supersededBy": "gpt-6-2-sol",
+      "bestCodingScore": 51.48,
+      "latestCodingScore": 50.98
+    },
+    {
+      "modelSlug": "mistral-5-0-flash",
+      "family": "mistral-flash",
+      "supersededBy": "mistral-5-flash",
+      "bestCodingScore": 35.64,
+      "latestCodingScore": 44.96
+    },
+    {
+      "modelSlug": "muse-ember",
+      "family": "muse-ember",
+      "supersededBy": "muse-ember-1-1",
+      "bestCodingScore": 36.79,
+      "latestCodingScore": 43.2
+    },
+    {
+      "modelSlug": "mistral-5-0-nano",
+      "family": "mistral-nano",
+      "supersededBy": "mistral-5-nano",
+      "bestCodingScore": 31.28,
+      "latestCodingScore": 37.59
+    },
+    {
+      "modelSlug": "glm-5-3",
+      "family": "glm",
+      "supersededBy": "glm-5-4",
+      "bestCodingScore": 36.39,
+      "latestCodingScore": 38.26
+    }
+  ],
+  "localBenchOnly": [],
+  "belowFloor": [
+    {
+      "modelSlug": "muse-wonder-full",
+      "bestEffort": "max",
+      "codingScore": 51.81,
+      "terminalBench": 59.6,
+      "frontierCode": 35.02,
+      "wallTimeMin": 33.72,
+      "ttfaSec": null,
+      "reason": "Below Frontier score (55.8) and exceeded Standard/Quick latency or price cap (wall=33.72m, TTFA=-s)"
+    },
+    {
+      "modelSlug": "gpt-6-2-sol",
+      "bestEffort": "xhigh",
+      "codingScore": 50.98,
+      "terminalBench": 57.58,
+      "frontierCode": 40.44,
+      "wallTimeMin": 12.6,
+      "ttfaSec": 44.44,
+      "reason": "Below Frontier score (55.8) and exceeded Standard/Quick latency or price cap (wall=12.6m, TTFA=44.44s)"
+    },
+    {
+      "modelSlug": "mai-code-2-1",
+      "bestEffort": "max",
+      "codingScore": 50.62,
+      "terminalBench": 53.54,
+      "frontierCode": 39.22,
+      "wallTimeMin": 37.21,
+      "ttfaSec": null,
+      "reason": "Below Frontier score (55.8) and exceeded Standard/Quick latency or price cap (wall=37.21m, TTFA=-s)"
+    },
+    {
+      "modelSlug": "kimi-k3-1-pro",
+      "bestEffort": "max",
+      "codingScore": 48.44,
+      "terminalBench": 67.17,
+      "frontierCode": 22.02,
+      "wallTimeMin": 41.81,
+      "ttfaSec": 172.71,
+      "reason": "FC2 22.02% < 33%"
+    },
+    {
+      "modelSlug": "gpt-6-1-terra",
+      "bestEffort": "max",
+      "codingScore": 48.32,
+      "terminalBench": 50.51,
+      "frontierCode": 41.41,
+      "wallTimeMin": 28.09,
+      "ttfaSec": 176.57,
+      "reason": "Below Frontier score (55.8) and exceeded Standard/Quick latency or price cap (wall=28.09m, TTFA=176.57s)"
+    },
+    {
+      "modelSlug": "minimax-m4",
+      "bestEffort": "max",
+      "codingScore": 47.27,
+      "terminalBench": 58.59,
+      "frontierCode": 32.92,
+      "wallTimeMin": null,
+      "ttfaSec": 121.54,
+      "reason": "FC2 32.92% < 33%"
+    },
+    {
+      "modelSlug": "deepseek-v4-1-flash",
+      "bestEffort": "max",
+      "codingScore": 46.69,
+      "terminalBench": 54.04,
+      "frontierCode": 29.49,
+      "wallTimeMin": 19.38,
+      "ttfaSec": 32.63,
+      "reason": "FC2 29.49% < 33%"
+    },
+    {
+      "modelSlug": "subq-savant-1-5",
+      "bestEffort": "max",
+      "codingScore": 46.62,
+      "terminalBench": 48.99,
+      "frontierCode": 31.13,
+      "wallTimeMin": 31.82,
+      "ttfaSec": null,
+      "reason": "FC2 31.13% < 33%"
+    },
+    {
+      "modelSlug": "kimi-k3-2-flash",
+      "bestEffort": "max",
+      "codingScore": 45.87,
+      "terminalBench": 58.59,
+      "frontierCode": 30.33,
+      "wallTimeMin": null,
+      "ttfaSec": null,
+      "reason": "FC2 30.33% < 33%"
+    },
+    {
+      "modelSlug": "mistral-5-flash",
+      "bestEffort": "max",
+      "codingScore": 44.96,
+      "terminalBench": 53.03,
+      "frontierCode": 26.43,
+      "wallTimeMin": 24.55,
+      "ttfaSec": null,
+      "reason": "FC2 26.43% < 33%"
+    },
+    {
+      "modelSlug": "gemini-4-argon",
+      "bestEffort": "high",
+      "codingScore": 44.05,
+      "terminalBench": 56.57,
+      "frontierCode": 24.82,
+      "wallTimeMin": 37.79,
+      "ttfaSec": 69.13,
+      "reason": "FC2 24.82% < 33%; score 44.05 < 44.7"
+    },
+    {
+      "modelSlug": "muse-ember-1-1",
+      "bestEffort": "max",
+      "codingScore": 43.2,
+      "terminalBench": 48.99,
+      "frontierCode": 27.55,
+      "wallTimeMin": 20.33,
+      "ttfaSec": 14.48,
+      "reason": "FC2 27.55% < 33%; score 43.2 < 44.7"
+    },
+    {
+      "modelSlug": "muse-wonder",
+      "bestEffort": "max",
+      "codingScore": 41.15,
+      "terminalBench": 47.47,
+      "frontierCode": 24.39,
+      "wallTimeMin": 27.21,
+      "ttfaSec": 16.51,
+      "reason": "TB 47.47% < 48%; FC2 24.39% < 33%; score 41.15 < 44.7"
+    },
+    {
+      "modelSlug": "glm-5-4",
+      "bestEffort": "max",
+      "codingScore": 38.26,
+      "terminalBench": 46.46,
+      "frontierCode": 28.24,
+      "wallTimeMin": null,
+      "ttfaSec": 37.47,
+      "reason": "TB 46.46% < 48%; FC2 28.24% < 33%; score 38.26 < 44.7"
+    },
+    {
+      "modelSlug": "mistral-5-nano",
+      "bestEffort": "max",
+      "codingScore": 37.59,
+      "terminalBench": 40.4,
+      "frontierCode": 23,
+      "wallTimeMin": 26.53,
+      "ttfaSec": null,
+      "reason": "TB 40.4% < 48%; FC2 23% < 33%; score 37.59 < 44.7"
+    },
+    {
+      "modelSlug": "mistral-large-4",
+      "bestEffort": "high",
+      "codingScore": 36.97,
+      "terminalBench": 42.42,
+      "frontierCode": 20.47,
+      "wallTimeMin": 49.04,
+      "ttfaSec": 36.11,
+      "reason": "TB 42.42% < 48%; FC2 20.47% < 33%; score 36.97 < 44.7"
+    },
+    {
+      "modelSlug": "grok-4-7",
+      "bestEffort": "xhigh",
+      "codingScore": 36.91,
+      "terminalBench": 32.32,
+      "frontierCode": 29.69,
+      "wallTimeMin": 36.63,
+      "ttfaSec": 76.59,
+      "reason": "TB 32.32% < 48%; FC2 29.69% < 33%; score 36.91 < 44.7"
+    },
+    {
+      "modelSlug": "glm-5-3-flash",
+      "bestEffort": "max",
+      "codingScore": 33.3,
+      "terminalBench": 38.38,
+      "frontierCode": 17.51,
+      "wallTimeMin": 45.57,
+      "ttfaSec": 82.25,
+      "reason": "TB 38.38% < 48%; FC2 17.51% < 33%; score 33.3 < 44.7"
+    },
+    {
+      "modelSlug": "muse-spark-1-3",
+      "bestEffort": "max",
+      "codingScore": 32.04,
+      "terminalBench": 29.8,
+      "frontierCode": 21.91,
+      "wallTimeMin": 24.44,
+      "ttfaSec": null,
+      "reason": "TB 29.8% < 48%; FC2 21.91% < 33%; score 32.04 < 44.7"
+    },
+    {
+      "modelSlug": "muse-glimmer-1-5",
+      "bestEffort": "xhigh",
+      "codingScore": 31.7,
+      "terminalBench": 28.28,
+      "frontierCode": 24.77,
+      "wallTimeMin": 35.13,
+      "ttfaSec": 84.1,
+      "reason": "TB 28.28% < 48%; FC2 24.77% < 33%; score 31.7 < 44.7"
+    },
+    {
+      "modelSlug": "ernie-5-5-flash-preview",
+      "bestEffort": "high",
+      "codingScore": 30.38,
+      "terminalBench": 37.88,
+      "frontierCode": 10.4,
+      "wallTimeMin": 32.14,
+      "ttfaSec": null,
+      "reason": "TB 37.88% < 48%; FC2 10.4% < 33%; score 30.38 < 44.7"
+    },
+    {
+      "modelSlug": "claude-haiku-5-5",
+      "bestEffort": "xhigh",
+      "codingScore": 29.3,
+      "terminalBench": 28.79,
+      "frontierCode": 29.93,
+      "wallTimeMin": null,
+      "ttfaSec": 49.55,
+      "reason": "TB 28.79% < 48%; FC2 29.93% < 33%; score 29.3 < 44.7"
+    },
+    {
+      "modelSlug": "nex-n3-flash-preview",
+      "bestEffort": "max",
+      "codingScore": 26.23,
+      "terminalBench": 29.29,
+      "frontierCode": 22.5,
+      "wallTimeMin": null,
+      "ttfaSec": null,
+      "reason": "TB 29.29% < 48%; FC2 22.5% < 33%; score 26.23 < 44.7"
+    },
+    {
+      "modelSlug": "gpt-6-luna",
+      "bestEffort": "max",
+      "codingScore": 22.87,
+      "terminalBench": 15.15,
+      "frontierCode": 24.09,
+      "wallTimeMin": 23.53,
+      "ttfaSec": 52.25,
+      "reason": "TB 15.15% < 48%; FC2 24.09% < 33%; score 22.87 < 44.7"
+    },
+    {
+      "modelSlug": "quasar-1-2-358b",
+      "bestEffort": "max",
+      "codingScore": 21.85,
+      "terminalBench": 28.28,
+      "frontierCode": 13.99,
+      "wallTimeMin": null,
+      "ttfaSec": 27.56,
+      "reason": "TB 28.28% < 48%; FC2 13.99% < 33%; score 21.85 < 44.7"
+    },
+    {
+      "modelSlug": "qwen4-35b-a3b",
+      "bestEffort": "xhigh",
+      "codingScore": 19.17,
+      "terminalBench": 21.72,
+      "frontierCode": 16.06,
+      "wallTimeMin": null,
+      "ttfaSec": 46.57,
+      "reason": "TB 21.72% < 48%; FC2 16.06% < 33%; score 19.17 < 44.7"
+    },
+    {
+      "modelSlug": "deepseek-v4-pro",
+      "bestEffort": "max",
+      "codingScore": 15.46,
+      "terminalBench": 14.14,
+      "frontierCode": 17.07,
+      "wallTimeMin": null,
+      "ttfaSec": 68.51,
+      "reason": "TB 14.14% < 48%; FC2 17.07% < 33%; score 15.46 < 44.7"
+    },
+    {
+      "modelSlug": "beam-1-0",
+      "bestEffort": "max",
+      "codingScore": 10.48,
+      "terminalBench": 4.04,
+      "frontierCode": 4.76,
+      "wallTimeMin": 40.45,
+      "ttfaSec": null,
+      "reason": "TB 4.04% < 48%; FC2 4.76% < 33%; score 10.48 < 44.7"
+    },
+    {
+      "modelSlug": "deepseek-v4-flash-vision",
+      "bestEffort": "max",
+      "codingScore": 10,
+      "terminalBench": 11.11,
+      "frontierCode": null,
+      "wallTimeMin": null,
+      "ttfaSec": 41.01,
+      "reason": "TB 11.11% < 48%; FC2 -% < 33%; score 10 < 44.7"
+    },
+    {
+      "modelSlug": "muse-spark-open",
+      "bestEffort": "xhigh",
+      "codingScore": 7.86,
+      "terminalBench": 8.08,
+      "frontierCode": 7.6,
+      "wallTimeMin": null,
+      "ttfaSec": 8.6,
+      "reason": "TB 8.08% < 48%; FC2 7.6% < 33%; score 7.86 < 44.7"
+    },
+    {
+      "modelSlug": "inkling",
+      "bestEffort": "xhigh",
+      "codingScore": 2.6,
+      "terminalBench": 1.52,
+      "frontierCode": 3.92,
+      "wallTimeMin": null,
+      "ttfaSec": 13.16,
+      "reason": "TB 1.52% < 48%; FC2 3.92% < 33%; score 2.6 < 44.7"
+    },
+    {
+      "modelSlug": "quasar-438b",
+      "bestEffort": "max",
+      "codingScore": 0.91,
+      "terminalBench": 1.01,
+      "frontierCode": null,
+      "wallTimeMin": null,
+      "ttfaSec": null,
+      "reason": "TB 1.01% < 48%; FC2 -% < 33%; score 0.91 < 44.7"
+    },
+    {
+      "modelSlug": "hypernova-60b",
+      "bestEffort": "high",
+      "codingScore": 0,
+      "terminalBench": 0,
+      "frontierCode": null,
+      "wallTimeMin": null,
+      "ttfaSec": null,
+      "reason": "TB 0% < 48%; FC2 -% < 33%; score 0 < 44.7"
+    },
+    {
+      "modelSlug": "gpt-oss-20b",
+      "bestEffort": "high",
+      "codingScore": 0,
+      "terminalBench": 0,
+      "frontierCode": null,
+      "wallTimeMin": null,
+      "ttfaSec": 19.89,
+      "reason": "TB 0% < 48%; FC2 -% < 33%; score 0 < 44.7"
+    },
+    {
+      "modelSlug": "gpt-oss-120b",
+      "bestEffort": "high",
+      "codingScore": 0,
+      "terminalBench": 0,
+      "frontierCode": 0,
+      "wallTimeMin": null,
+      "ttfaSec": 9.25,
+      "reason": "TB 0% < 48%; FC2 0% < 33%; score 0 < 44.7"
+    }
+  ],
+  "unranked": [
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "step-5-preview",
+      "label": "step-5-preview",
+      "modelSlug": "step-5-preview",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-8-max",
+      "label": "qwen3-8-max",
+      "modelSlug": "qwen3-8-max",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "amazon-ergo",
+      "label": "amazon-ergo",
+      "modelSlug": "amazon-ergo",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen4-max",
+      "label": "qwen4-max",
+      "modelSlug": "qwen4-max",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 1.425,
+        "outputPricePerM": 4.275,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "step-5",
+      "label": "step-5",
+      "modelSlug": "step-5",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 1,
+        "outputPricePerM": 2.7,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "tencent-hy4",
+      "label": "tencent-hy4",
+      "modelSlug": "tencent-hy4",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "reflection-beam-2-0-pre-rl-checkpoint",
+      "label": "reflection-beam-2-0-pre-rl-checkpoint",
+      "modelSlug": "reflection-beam-2-0-pre-rl-checkpoint",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "mimo-v2-6-pro",
+      "label": "mimo-v2-6-pro",
+      "modelSlug": "mimo-v2-6-pro",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.435,
+        "outputPricePerM": 0.87,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "ling-3-2-flash",
+      "label": "ling-3-2-flash",
+      "modelSlug": "ling-3-2-flash",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.3,
+        "outputPricePerM": 0.9,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "ernie-5-5-flash",
+      "label": "ernie-5-5-flash",
+      "modelSlug": "ernie-5-5-flash",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nanbeige4-3-33b",
+      "label": "nanbeige4-3-33b",
+      "modelSlug": "nanbeige4-3-33b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "ling-3-2-air",
+      "label": "ling-3-2-air",
+      "modelSlug": "ling-3-2-air",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.5,
+        "outputPricePerM": 1,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "minimax-m3-1-flash",
+      "label": "minimax-m3-1-flash",
+      "modelSlug": "minimax-m3-1-flash",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.15,
+        "outputPricePerM": 0.6,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-8-flash-next",
+      "label": "qwen3-8-flash-next",
+      "modelSlug": "qwen3-8-flash-next",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "mimo-v2-6-flash",
+      "label": "mimo-v2-6-flash",
+      "modelSlug": "mimo-v2-6-flash",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.14,
+        "outputPricePerM": 0.28,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "joyai-vl",
+      "label": "joyai-vl",
+      "modelSlug": "joyai-vl",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "tencent-hy4-flash",
+      "label": "tencent-hy4-flash",
+      "modelSlug": "tencent-hy4-flash",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "jt-4-1-flash-236b-a21b",
+      "label": "jt-4-1-flash-236b-a21b",
+      "modelSlug": "jt-4-1-flash-236b-a21b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "inkling-2-small",
+      "label": "inkling-2-small",
+      "modelSlug": "inkling-2-small",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.15,
+        "outputPricePerM": 0.5,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "gpt-5-5-instant-06-26",
+      "label": "gpt-5-5-instant-06-26",
+      "modelSlug": "gpt-5-5-instant-06-26",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "solar-mini-4-5",
+      "label": "solar-mini-4-5",
+      "modelSlug": "solar-mini-4-5",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.03,
+        "outputPricePerM": 0.12,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-8-2-4t-a95b",
+      "label": "qwen3-8-2-4t-a95b",
+      "modelSlug": "qwen3-8-2-4t-a95b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 2,
+        "outputPricePerM": 6,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "agnes-2-5-pro-theta",
+      "label": "agnes-2-5-pro-theta",
+      "modelSlug": "agnes-2-5-pro-theta",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nanbeige4-3-3b",
+      "label": "nanbeige4-3-3b",
+      "modelSlug": "nanbeige4-3-3b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "inkling-2-mini",
+      "label": "inkling-2-mini",
+      "modelSlug": "inkling-2-mini",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.0248,
+        "outputPricePerM": 0.099,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "gemini-3-1-pro-preview",
+      "label": "gemini-3-1-pro-preview",
+      "modelSlug": "gemini-3-1-pro-preview",
+      "effortControl": "effort",
+      "releaseDate": "2026-02-19",
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 2,
+        "outputPricePerM": 12,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "reflection-beam",
+      "label": "reflection-beam",
+      "modelSlug": "reflection-beam",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "midm-k-3-0-pro",
+      "label": "midm-k-3-0-pro",
+      "modelSlug": "midm-k-3-0-pro",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.2,
+        "outputPricePerM": 0.8,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "k2-horizon-375b-a23b",
+      "label": "k2-horizon-375b-a23b",
+      "modelSlug": "k2-horizon-375b-a23b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "gemini-3-5-flash-lite",
+      "label": "gemini-3-5-flash-lite",
+      "modelSlug": "gemini-3-5-flash-lite",
+      "effortControl": "effort",
+      "releaseDate": "2026-07-21",
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.3,
+        "outputPricePerM": 2.5,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "k2-horizon-7b",
+      "label": "k2-horizon-7b",
+      "modelSlug": "k2-horizon-7b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "kimi-k2-7-code",
+      "label": "kimi-k2-7-code",
+      "modelSlug": "kimi-k2-7-code",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.63,
+        "outputPricePerM": 3.5,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-7-plus",
+      "label": "qwen3-7-plus",
+      "modelSlug": "qwen3-7-plus",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.32,
+        "outputPricePerM": 1.28,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "command-a-plus",
+      "label": "command-a-plus",
+      "modelSlug": "command-a-plus",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.3,
+        "outputPricePerM": 1.5,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "apodex-1-1",
+      "label": "apodex-1-1",
+      "modelSlug": "apodex-1-1",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nemotron-3-5-lightning",
+      "label": "nemotron-3-5-lightning",
+      "modelSlug": "nemotron-3-5-lightning",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.025,
+        "outputPricePerM": 0.1,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-5-9b",
+      "label": "qwen3-5-9b",
+      "modelSlug": "qwen3-5-9b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.085,
+        "outputPricePerM": 0.125,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nemotron-3-ultra-550b-a55b",
+      "label": "nemotron-3-ultra-550b-a55b",
+      "modelSlug": "nemotron-3-ultra-550b-a55b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.3,
+        "outputPricePerM": 1.2,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "k2-horizon-32b",
+      "label": "k2-horizon-32b",
+      "modelSlug": "k2-horizon-32b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "trinity-large-thinking",
+      "label": "trinity-large-thinking",
+      "modelSlug": "trinity-large-thinking",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "ring-2-6-1t",
+      "label": "ring-2-6-1t",
+      "modelSlug": "ring-2-6-1t",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nemotron-3-5-super-vl",
+      "label": "nemotron-3-5-super-vl",
+      "modelSlug": "nemotron-3-5-super-vl",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.15,
+        "outputPricePerM": 0.47,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "north-mini-code",
+      "label": "north-mini-code",
+      "modelSlug": "north-mini-code",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "granite-4-2-3b",
+      "label": "granite-4-2-3b",
+      "modelSlug": "granite-4-2-3b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-5-397b-a17b",
+      "label": "qwen3-5-397b-a17b",
+      "modelSlug": "qwen3-5-397b-a17b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.45,
+        "outputPricePerM": 3,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "granite-4-2-30b",
+      "label": "granite-4-2-30b",
+      "modelSlug": "granite-4-2-30b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "solar-pro-4",
+      "label": "solar-pro-4",
+      "modelSlug": "solar-pro-4",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "k-exaone-2-0",
+      "label": "k-exaone-2-0",
+      "modelSlug": "k-exaone-2-0",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-5-122b-a10b",
+      "label": "qwen3-5-122b-a10b",
+      "modelSlug": "qwen3-5-122b-a10b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.26,
+        "outputPricePerM": 2.08,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "lfm3-vl-2b",
+      "label": "lfm3-vl-2b",
+      "modelSlug": "lfm3-vl-2b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "k2-horizon-3-7b",
+      "label": "k2-horizon-3-7b",
+      "modelSlug": "k2-horizon-3-7b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "mistral-small-4",
+      "label": "mistral-small-4",
+      "modelSlug": "mistral-small-4",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "ling-3-0-flash-vl",
+      "label": "ling-3-0-flash-vl",
+      "modelSlug": "ling-3-0-flash-vl",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "k2-horizon-mova-36b-a4b",
+      "label": "k2-horizon-mova-36b-a4b",
+      "modelSlug": "k2-horizon-mova-36b-a4b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "longcat-2-0",
+      "label": "longcat-2-0",
+      "modelSlug": "longcat-2-0",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "minicpm5-2b",
+      "label": "minicpm5-2b",
+      "modelSlug": "minicpm5-2b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "ministral-3-3b",
+      "label": "ministral-3-3b",
+      "modelSlug": "ministral-3-3b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "ling-3-0-flash-fin",
+      "label": "ling-3-0-flash-fin",
+      "modelSlug": "ling-3-0-flash-fin",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "gemma-4-26b-a4b",
+      "label": "gemma-4-26b-a4b",
+      "modelSlug": "gemma-4-26b-a4b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "ministral-3-14b",
+      "label": "ministral-3-14b",
+      "modelSlug": "ministral-3-14b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "mercury-2-5",
+      "label": "mercury-2-5",
+      "modelSlug": "mercury-2-5",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nvidia-nemotron-3-nano-30b-a3b",
+      "label": "nvidia-nemotron-3-nano-30b-a3b",
+      "modelSlug": "nvidia-nemotron-3-nano-30b-a3b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nemotron-3-5-bolt-74b-a9b",
+      "label": "nemotron-3-5-bolt-74b-a9b",
+      "modelSlug": "nemotron-3-5-bolt-74b-a9b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "ling-3-0-tiny",
+      "label": "ling-3-0-tiny",
+      "modelSlug": "ling-3-0-tiny",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "celeris-1",
+      "label": "celeris-1",
+      "modelSlug": "celeris-1",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "a-x-k2",
+      "label": "a-x-k2",
+      "modelSlug": "a-x-k2",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "minicpm5-15b-a2-5b",
+      "label": "minicpm5-15b-a2-5b",
+      "modelSlug": "minicpm5-15b-a2-5b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "llama-4-maverick",
+      "label": "llama-4-maverick",
+      "modelSlug": "llama-4-maverick",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.35,
+        "outputPricePerM": 1,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "ministral-3-8b",
+      "label": "ministral-3-8b",
+      "modelSlug": "ministral-3-8b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "k2-horizon-0-9b",
+      "label": "k2-horizon-0-9b",
+      "modelSlug": "k2-horizon-0-9b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nvidia-nemotron-3-nano-4b",
+      "label": "nvidia-nemotron-3-nano-4b",
+      "modelSlug": "nvidia-nemotron-3-nano-4b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "llama-4-scout",
+      "label": "llama-4-scout",
+      "modelSlug": "llama-4-scout",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.1,
+        "outputPricePerM": 0.3,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "granite-4-2-8b",
+      "label": "granite-4-2-8b",
+      "modelSlug": "granite-4-2-8b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.06,
+        "outputPricePerM": 0.15,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "lfm3-1-7b",
+      "label": "lfm3-1-7b",
+      "modelSlug": "lfm3-1-7b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "gemma-4-31b",
+      "label": "gemma-4-31b",
+      "modelSlug": "gemma-4-31b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "gemma-4-e4b",
+      "label": "gemma-4-e4b",
+      "modelSlug": "gemma-4-e4b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "mistral-medium-3-5",
+      "label": "mistral-medium-3-5",
+      "modelSlug": "mistral-medium-3-5",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 1.5,
+        "outputPricePerM": 7.5,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-coder-next",
+      "label": "qwen3-coder-next",
+      "modelSlug": "qwen3-coder-next",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.12,
+        "outputPricePerM": 0.8,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "gemma-4-12b",
+      "label": "gemma-4-12b",
+      "modelSlug": "gemma-4-12b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "jt-35b-flash",
+      "label": "jt-35b-flash",
+      "modelSlug": "jt-35b-flash",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-5-omni-plus",
+      "label": "qwen3-5-omni-plus",
+      "modelSlug": "qwen3-5-omni-plus",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nova-2-0-omni",
+      "label": "nova-2-0-omni",
+      "modelSlug": "nova-2-0-omni",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "gemma-3-270m",
+      "label": "gemma-3-270m",
+      "modelSlug": "gemma-3-270m",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nemotron-3-5-bolt-e4b-q4km",
+      "label": "nemotron-3-5-bolt-e4b-q4km",
+      "modelSlug": "nemotron-3-5-bolt-e4b-q4km",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-5-2b",
+      "label": "qwen3-5-2b",
+      "modelSlug": "qwen3-5-2b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-omni-30b-a3b-instruct",
+      "label": "qwen3-omni-30b-a3b-instruct",
+      "modelSlug": "qwen3-omni-30b-a3b-instruct",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nova-2-0-pro-preview",
+      "label": "nova-2-0-pro-preview",
+      "modelSlug": "nova-2-0-pro-preview",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "o3",
+      "label": "o3",
+      "modelSlug": "o3",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "granite-4-0-micro",
+      "label": "granite-4-0-micro",
+      "modelSlug": "granite-4-0-micro",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "hermes-4-llama-3-1-70b",
+      "label": "hermes-4-llama-3-1-70b",
+      "modelSlug": "hermes-4-llama-3-1-70b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-next-80b-a3b-instruct",
+      "label": "qwen3-next-80b-a3b-instruct",
+      "modelSlug": "qwen3-next-80b-a3b-instruct",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.09,
+        "outputPricePerM": 1.1,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "phi-4-multimodal",
+      "label": "phi-4-multimodal",
+      "modelSlug": "phi-4-multimodal",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nvidia-nemotron-nano-9b-v2",
+      "label": "nvidia-nemotron-nano-9b-v2",
+      "modelSlug": "nvidia-nemotron-nano-9b-v2",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "g9v3-3b",
+      "label": "g9v3-3b",
+      "modelSlug": "g9v3-3b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-5-4b",
+      "label": "qwen3-5-4b",
+      "modelSlug": "qwen3-5-4b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "lingsante-3-1-flash-1119",
+      "label": "lingsante-3-1-flash-1119",
+      "modelSlug": "lingsante-3-1-flash-1119",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "olmo-3-7b-think",
+      "label": "olmo-3-7b-think",
+      "modelSlug": "olmo-3-7b-think",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "hyperclova-x-seed-think-32b",
+      "label": "hyperclova-x-seed-think-32b",
+      "modelSlug": "hyperclova-x-seed-think-32b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nova-micro",
+      "label": "nova-micro",
+      "modelSlug": "nova-micro",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "exaone-4-5-33b",
+      "label": "exaone-4-5-33b",
+      "modelSlug": "exaone-4-5-33b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "intellect-3",
+      "label": "intellect-3",
+      "modelSlug": "intellect-3",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "olmo-3-1-32b-think",
+      "label": "olmo-3-1-32b-think",
+      "modelSlug": "olmo-3-1-32b-think",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nex-n2-pro",
+      "label": "nex-n2-pro",
+      "modelSlug": "nex-n2-pro",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "lfm2-5-vl-1-6b",
+      "label": "lfm2-5-vl-1-6b",
+      "modelSlug": "lfm2-5-vl-1-6b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "jt-mini",
+      "label": "jt-mini",
+      "modelSlug": "jt-mini",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "molmo2-8b",
+      "label": "molmo2-8b",
+      "modelSlug": "molmo2-8b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-5-0-8b",
+      "label": "qwen3-5-0-8b",
+      "modelSlug": "qwen3-5-0-8b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "minicpm-v-4-6-1-3b",
+      "label": "minicpm-v-4-6-1-3b",
+      "modelSlug": "minicpm-v-4-6-1-3b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "sarvam-105b",
+      "label": "sarvam-105b",
+      "modelSlug": "sarvam-105b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "llama-3-1-instruct-405b",
+      "label": "llama-3-1-instruct-405b",
+      "modelSlug": "llama-3-1-instruct-405b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "ring-flash-2-0",
+      "label": "ring-flash-2-0",
+      "modelSlug": "ring-flash-2-0",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "lfm2-5-1-2b-instruct",
+      "label": "lfm2-5-1-2b-instruct",
+      "modelSlug": "lfm2-5-1-2b-instruct",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "apertus-70b-instruct",
+      "label": "apertus-70b-instruct",
+      "modelSlug": "apertus-70b-instruct",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "granite-4-0-350m",
+      "label": "granite-4-0-350m",
+      "modelSlug": "granite-4-0-350m",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "kimi-linear-48b-a3b-instruct",
+      "label": "kimi-linear-48b-a3b-instruct",
+      "modelSlug": "kimi-linear-48b-a3b-instruct",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "solar-open-100b",
+      "label": "solar-open-100b",
+      "modelSlug": "solar-open-100b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "gpt-5-3-codex",
+      "label": "gpt-5-3-codex",
+      "modelSlug": "gpt-5-3-codex",
+      "effortControl": "effort",
+      "releaseDate": "2026-02-05",
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 1.75,
+        "outputPricePerM": 14,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "lfm2-5-1-2b-thinking",
+      "label": "lfm2-5-1-2b-thinking",
+      "modelSlug": "lfm2-5-1-2b-thinking",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "tri-21b-think-v0-5",
+      "label": "tri-21b-think-v0-5",
+      "modelSlug": "tri-21b-think-v0-5",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "granite-4-0-h-small",
+      "label": "granite-4-0-h-small",
+      "modelSlug": "granite-4-0-h-small",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "llama-3-2-instruct-11b-vision",
+      "label": "llama-3-2-instruct-11b-vision",
+      "modelSlug": "llama-3-2-instruct-11b-vision",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "longcat-flash-lite",
+      "label": "longcat-flash-lite",
+      "modelSlug": "longcat-flash-lite",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nemotron-3-5-bolt-e4b-4gb",
+      "label": "nemotron-3-5-bolt-e4b-4gb",
+      "modelSlug": "nemotron-3-5-bolt-e4b-4gb",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nova-2-0-lite",
+      "label": "nova-2-0-lite",
+      "modelSlug": "nova-2-0-lite",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "motif-2-12-7b-reasoning",
+      "label": "motif-2-12-7b-reasoning",
+      "modelSlug": "motif-2-12-7b-reasoning",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nvidia-nemotron-nano-12b-v2-vl",
+      "label": "nvidia-nemotron-nano-12b-v2-vl",
+      "modelSlug": "nvidia-nemotron-nano-12b-v2-vl",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-5-omni-flash",
+      "label": "qwen3-5-omni-flash",
+      "modelSlug": "qwen3-5-omni-flash",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "magistral-small-2509",
+      "label": "magistral-small-2509",
+      "modelSlug": "magistral-small-2509",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "gemma-4-e2b",
+      "label": "gemma-4-e2b",
+      "modelSlug": "gemma-4-e2b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "sarvam-30b",
+      "label": "sarvam-30b",
+      "modelSlug": "sarvam-30b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "minicpm5-1b",
+      "label": "minicpm5-1b",
+      "modelSlug": "minicpm5-1b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "jamba-1-7-large",
+      "label": "jamba-1-7-large",
+      "modelSlug": "jamba-1-7-large",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "dfs-flash1",
+      "label": "dfs-flash1",
+      "modelSlug": "dfs-flash1",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "solar-open2-250b",
+      "label": "solar-open2-250b",
+      "modelSlug": "solar-open2-250b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "tiny-aya-global",
+      "label": "tiny-aya-global",
+      "modelSlug": "tiny-aya-global",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "exaone-4-0-1-2b",
+      "label": "exaone-4-0-1-2b",
+      "modelSlug": "exaone-4-0-1-2b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "hermes-4-llama-3-1-405b",
+      "label": "hermes-4-llama-3-1-405b",
+      "modelSlug": "hermes-4-llama-3-1-405b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "inkling-interaction",
+      "label": "inkling-interaction",
+      "modelSlug": "inkling-interaction",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "magistral-medium-2509",
+      "label": "magistral-medium-2509",
+      "modelSlug": "magistral-medium-2509",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "apertus-8b-instruct",
+      "label": "apertus-8b-instruct",
+      "modelSlug": "apertus-8b-instruct",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nemotron-3-nano-omni-30b-a3b",
+      "label": "nemotron-3-nano-omni-30b-a3b",
+      "modelSlug": "nemotron-3-nano-omni-30b-a3b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "olmo-3-7b-instruct",
+      "label": "olmo-3-7b-instruct",
+      "modelSlug": "olmo-3-7b-instruct",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "gpt-6-sol-daybreak-blue",
+      "label": "gpt-6-sol-daybreak-blue",
+      "modelSlug": "gpt-6-sol-daybreak-blue",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "olmo-3-1-32b-instruct",
+      "label": "olmo-3-1-32b-instruct",
+      "modelSlug": "olmo-3-1-32b-instruct",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "llama-3-3-instruct-70b",
+      "label": "llama-3-3-instruct-70b",
+      "modelSlug": "llama-3-3-instruct-70b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nemotron-cascade-2-30b-a3b",
+      "label": "nemotron-cascade-2-30b-a3b",
+      "modelSlug": "nemotron-cascade-2-30b-a3b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "r1-1776",
+      "label": "r1-1776",
+      "modelSlug": "r1-1776",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "llama-3-2-instruct-90b-vision",
+      "label": "llama-3-2-instruct-90b-vision",
+      "modelSlug": "llama-3-2-instruct-90b-vision",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "phi-4-mini",
+      "label": "phi-4-mini",
+      "modelSlug": "phi-4-mini",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "gemini-3-deep-think",
+      "label": "gemini-3-deep-think",
+      "modelSlug": "gemini-3-deep-think",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "ernie-5-0-thinking-preview",
+      "label": "ernie-5-0-thinking-preview",
+      "modelSlug": "ernie-5-0-thinking-preview",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "granite-4-0-h-350m",
+      "label": "granite-4-0-h-350m",
+      "modelSlug": "granite-4-0-h-350m",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "apriel-v1-6-15b-thinker",
+      "label": "apriel-v1-6-15b-thinker",
+      "modelSlug": "apriel-v1-6-15b-thinker",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "deephermes-3-mistral-24b-preview",
+      "label": "deephermes-3-mistral-24b-preview",
+      "modelSlug": "deephermes-3-mistral-24b-preview",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "step3-vl-10b",
+      "label": "step3-vl-10b",
+      "modelSlug": "step3-vl-10b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "ernie-4-5-300b-a47b",
+      "label": "ernie-4-5-300b-a47b",
+      "modelSlug": "ernie-4-5-300b-a47b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "molmo-7b-d",
+      "label": "molmo-7b-d",
+      "modelSlug": "molmo-7b-d",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "motif-3",
+      "label": "motif-3",
+      "modelSlug": "motif-3",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.3,
+        "outputPricePerM": 1.2,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "jamba-1-7-mini",
+      "label": "jamba-1-7-mini",
+      "modelSlug": "jamba-1-7-mini",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "deephermes-3-llama-3-1-8b-preview",
+      "label": "deephermes-3-llama-3-1-8b-preview",
+      "modelSlug": "deephermes-3-llama-3-1-8b-preview",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-omni-30b-a3b",
+      "label": "qwen3-omni-30b-a3b",
+      "modelSlug": "qwen3-omni-30b-a3b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "g9v3-39a5b",
+      "label": "g9v3-39a5b",
+      "modelSlug": "g9v3-39a5b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "diffusiongemma-26b-a4b",
+      "label": "diffusiongemma-26b-a4b",
+      "modelSlug": "diffusiongemma-26b-a4b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "falcon-h1r-7b",
+      "label": "falcon-h1r-7b",
+      "modelSlug": "falcon-h1r-7b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "qwen3-next-80b-a3b",
+      "label": "qwen3-next-80b-a3b",
+      "modelSlug": "qwen3-next-80b-a3b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "llama-3-1-nemotron-ultra-253b-v1",
+      "label": "llama-3-1-nemotron-ultra-253b-v1",
+      "modelSlug": "llama-3-1-nemotron-ultra-253b-v1",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "granite-4-0-h-nano-1b",
+      "label": "granite-4-0-h-nano-1b",
+      "modelSlug": "granite-4-0-h-nano-1b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "reka-flash-3",
+      "label": "reka-flash-3",
+      "modelSlug": "reka-flash-3",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.1,
+        "outputPricePerM": 0.2,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "lfm2-5-2-6b",
+      "label": "lfm2-5-2-6b",
+      "modelSlug": "lfm2-5-2-6b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "lfm2-5-8b-a1b",
+      "label": "lfm2-5-8b-a1b",
+      "modelSlug": "lfm2-5-8b-a1b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "gpt-5-5-pro",
+      "label": "gpt-5-5-pro",
+      "modelSlug": "gpt-5-5-pro",
+      "effortControl": "effort",
+      "releaseDate": "2026-04-23",
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 30,
+        "outputPricePerM": 180,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "nova-premier",
+      "label": "nova-premier",
+      "modelSlug": "nova-premier",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "cogito-v2-1",
+      "label": "cogito-v2-1",
+      "modelSlug": "cogito-v2-1",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "phi-4",
+      "label": "phi-4",
+      "modelSlug": "phi-4",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": 0.07,
+        "outputPricePerM": 0.14,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "jamba-reasoning-3b",
+      "label": "jamba-reasoning-3b",
+      "modelSlug": "jamba-reasoning-3b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "lfm2-24b-a2b",
+      "label": "lfm2-24b-a2b",
+      "modelSlug": "lfm2-24b-a2b",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    },
+    {
+      "instanceId": "global",
+      "instanceName": "Public Catalog",
+      "modelId": "kat-coder-pro-v2",
+      "label": "kat-coder-pro-v2",
+      "modelSlug": "kat-coder-pro-v2",
+      "effortControl": "effort",
+      "releaseDate": null,
+      "evidenceLevel": "unranked",
+      "reason": "No public AA/Vals coding benchmark score found.",
+      "metrics": {
+        "inputPricePerM": null,
+        "outputPricePerM": null,
+        "localTps": null,
+        "localTtfatSec": null,
+        "localRubricScore": null,
+        "localPassRatePct": null
+      }
+    }
+  ],
+  "effortOrder": {
+    "minimal": 1,
+    "none": 1,
+    "low": 2,
+    "medium": 3,
+    "high": 4,
+    "xhigh": 5,
+    "max": 6,
+    "persistent": 7
+  }
+}

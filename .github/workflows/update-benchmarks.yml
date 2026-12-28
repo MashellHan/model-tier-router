@@ -1,0 +1,43 @@
+name: Update Public Coding Benchmarks
+
+on:
+  schedule:
+    # Weekly on Monday at 02:00 UTC
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-benchmarks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync authoritative benchmarks
+        run: npm run sync
+
+      - name: Generate global coding tiers snapshot
+        run: node scripts/rank-tiers.mjs --mode global --billing api --out data/coding-tiers-global.json
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Commit updated snapshots if changed
+        run: |
+          if [ -n "$(git status --porcelain data/benchmarks.json data/coding-tiers-global.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/benchmarks.json data/coding-tiers-global.json
+            git commit -m "chore(data): refresh public coding benchmarks"
+            git push
+          else
+            echo "No benchmark changes detected."
+          fi
