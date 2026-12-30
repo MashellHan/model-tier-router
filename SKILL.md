@@ -59,6 +59,17 @@ Then pass the returned `model_selection` directly to `start_thread({ title, mess
 - **Router / Lead owns acceptance**: Even when delegating a `quick` or `standard` worker, verify the diff/tests before closing the task.
 - **Auto-escalate one tier on retry**: If a `quick` worker fails verification or hits a subtle multi-file regression, re-run the fix on `standard` (or `standard` → `frontier`) instead of looping on the same low tier.
 
+
+### 4. Native `invoke_subagent` Tiering & Engine Compatibility
+
+- **Never pair `instanceId: "codex"` with `gemini-*` models** (e.g. `raven::gemini-4-neon`): Codex cannot convert tool schemas for Gemini models and fails immediately. Always run Gemini models on `antigravity` (or `opencodeGo`).
+- **Do not blindly pass `Model: "inherit"` to native `invoke_subagent`**:
+  - Use lightweight models (`flash` / `flash_lite` or `quick` tier like `gemini-4-hydrogen-high`) for read-only repo scans, batch text translation, log collection, and status monitoring.
+  - Keep `inherit` / `standard` only when the subagent writes non-trivial code, performs multi-file edits, or needs deep reasoning.
+- **Scope child threads to prevent `HTTP 408 / 413` payload blowups**:
+  - Split mega-tasks (> ~80 tool calls or > 25–30 min) into smaller sequential or parallel child threads with explicit file manifests, especially on `gpt-6.3-astra (max)`.
+  - For video or multi-image visual inspection, inspect at `medium` resolution in small batches instead of loading multiple full `.mp4` files plus many `high`-resolution sheets into a single session.
+
 ## Extending to Future Categories
 
 `config/tier-policy.json` is structured under `categories.<name>` (`coding` in v0.1). Future categories (such as `image-gen`, `vision`, `long-context`) plug into the same policy + sync + rank pipeline without changing how orchestrators call `recommend.mjs`.
