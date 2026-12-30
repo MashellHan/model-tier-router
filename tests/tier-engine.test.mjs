@@ -236,26 +236,26 @@ test('rankCodingTiers keeps heavyweights in Frontier, fast mid-price in Standard
         supportedEfforts: ['low', 'medium', 'high', 'xhigh', 'max'],
       },
       {
-        instanceId: 'codex',
-        instanceName: 'Codex',
-        harnessFamily: 'codex',
-        modelId: 'raven::gemini-4-neon',
+        instanceId: 'antigravity',
+        instanceName: 'Google Gemini (Antigravity)',
+        harnessFamily: 'antigravity',
+        modelId: 'gemini-4-neon',
         label: 'gemini-4-neon',
         modelSlug: 'gemini-4-neon',
-        supportsEffortParam: true,
-        supportsVariants: false,
+        supportsEffortParam: false,
+        supportsVariants: true,
         hasAgentTools: true,
         supportedEfforts: ['low', 'medium', 'high', 'xhigh'],
       },
       {
-        instanceId: 'codex',
-        instanceName: 'Codex',
-        harnessFamily: 'codex',
-        modelId: 'raven::gemini-4-hydrogen',
+        instanceId: 'antigravity',
+        instanceName: 'Google Gemini (Antigravity)',
+        harnessFamily: 'antigravity',
+        modelId: 'gemini-4-hydrogen',
         label: 'gemini-4-hydrogen',
         modelSlug: 'gemini-4-hydrogen',
-        supportsEffortParam: true,
-        supportsVariants: false,
+        supportsEffortParam: false,
+        supportsVariants: true,
         hasAgentTools: true,
         supportedEfforts: ['low', 'medium', 'high', 'xhigh'],
       },
@@ -352,4 +352,70 @@ test('rankCodingTiers keeps heavyweights in Frontier, fast mid-price in Standard
     res.unranked.some((u) => u.modelSlug === 'unranked-custom'),
     true,
   );
+});
+
+test('rankCodingTiers excludes incompatible codex + gemini local candidates', () => {
+  const fakeBench = {
+    syncedAt: '2026-12-30T00:00:00.000Z',
+    sources: [],
+    codingAgents: [
+      {
+        modelSlug: 'gemini-4-neon',
+        effort: 'high',
+        agentName: 'Antigravity CLI',
+        harnessFamily: 'antigravity',
+        isRouter: false,
+        indexScore: 55.3,
+        terminalBench: 64.7,
+        frontierCode: 41.4,
+        wallTimeMin: 20,
+        costPerTaskUsd: 4.0,
+      },
+    ],
+    modelVariants: [
+      {
+        modelSlug: 'gemini-4-neon',
+        effort: 'high',
+        terminalBench: 64.7,
+        frontierCode: 41.4,
+        ttfaSec: 25,
+        outputSpeedTps: 125,
+        inputPricePerM: 3,
+        outputPricePerM: 15,
+      },
+    ],
+    valsIndex: [],
+    pricing: {},
+  };
+  const fakeLocal = {
+    candidates: [
+      {
+        instanceId: 'codex',
+        instanceName: 'Codex',
+        harnessFamily: 'codex',
+        modelId: 'raven::gemini-4-neon',
+        modelSlug: 'gemini-4-neon',
+        supportsEffortParam: true,
+        supportsVariants: false,
+        hasAgentTools: true,
+        supportedEfforts: ['high'],
+      },
+      {
+        instanceId: 'antigravity',
+        instanceName: 'Google Gemini (Antigravity)',
+        harnessFamily: 'antigravity',
+        modelId: 'gemini-4-neon',
+        modelSlug: 'gemini-4-neon',
+        supportsEffortParam: false,
+        supportsVariants: true,
+        hasAgentTools: true,
+        supportedEfforts: ['high'],
+      },
+    ],
+    localBenchBySlug: {},
+  };
+  const res = rankCodingTiers(fakeBench, fakeLocal, POLICY, { mode: 'local' });
+  const allRecs = Object.values(res.tiers).flatMap((t) => t.recommendations || []);
+  assert.equal(allRecs.some((r) => r.instanceId === 'codex' && r.modelSlug.includes('gemini')), false);
+  assert.equal(allRecs.some((r) => r.instanceId === 'antigravity' && r.modelSlug === 'gemini-4-neon'), true);
 });

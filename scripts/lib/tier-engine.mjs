@@ -117,6 +117,7 @@ function buildEvaluatedEntries(benchmarks, localInventory, policy, options) {
     for (const c of localInventory.candidates) {
       if (isExcludedSlug(c.modelSlug, excludePatterns)) continue;
       if (requireAgentTools && c.hasAgentTools === false) continue;
+      if (isIncompatibleHarnessModel(c)) continue;
       rawCandidates.push(c);
     }
   } else {
@@ -499,6 +500,13 @@ function evaluateTierMatch(entry, rules, topCoding) {
   }
 
   return entry;
+}
+
+function isIncompatibleHarnessModel(cand) {
+  const inst = String(cand?.instanceId || '').toLowerCase();
+  const slug = String(cand?.modelSlug || cand?.modelId || '').toLowerCase();
+  // Codex cannot convert tool schemas for Gemini models; use antigravity or opencodeGo for Gemini.
+  return inst === 'codex' && slug.includes('gemini');
 }
 
 export function rankCodingTiers(benchmarks, localInventory, policy, options = {}) {

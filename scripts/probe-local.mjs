@@ -140,6 +140,11 @@ function loadLocalBenchEvidence(benchDir) {
 
 function isOptionCallable(inst, opt) {
   if (opt?.protocolUnsupported === true) return false;
+  // OpenMausBot Codex driver cannot convert tool schemas for Gemini models routed via local proxies (e.g. raven::gemini-4-*).
+  // Route Gemini models through antigravity / opencodeGo instead of codex.
+  if (inst?.instanceId === 'codex' && /gemini/i.test(String(opt?.id || '') + ' ' + String(opt?.label || ''))) {
+    return false;
+  }
   const routeId = String(opt?.providerRoute?.id || '');
   const isConfiguredCustomRoute = routeId.startsWith('configured:') || Boolean(opt?.custom);
   if (inst.snapshot?.authenticated) return true;
